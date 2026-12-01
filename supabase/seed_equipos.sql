@@ -1,0 +1,35 @@
+-- Equipos importados del Excel (hoja STATUS EQUIPOS NOV). Sin VPN ni credenciales:
+-- asígnalos desde la web (Equipos > Editar). Ejecutar DESPUÉS de 001_schema.sql.
+insert into public.devices (plaza, device_type, host, vpn_id, active) values
+  ('JIMENEZ', 'MODULADOR', '192.168.34.37', null, true),
+  ('JIMENEZ', 'MODULADOR', '192.168.34.38', null, true),
+  ('JIMENEZ', 'MODULADOR', '192.168.34.39', null, true),
+  ('JIMENEZ', 'IP_QAM', '192.168.34.40', null, true),
+  ('STA. BARBARA', 'IP_QAM', '192.168.34.50', null, true),
+  ('ALDAMA', 'IP_QAM', '192.168.0.142', null, true),
+  ('SAN TIBURCIO', 'IP_QAM', '192.168.0.200', null, true),
+  ('SAN TIBURCIO', 'SEP48', '192.168.0.155', null, true),
+  ('BLASS', 'IP_QAM', '192.168.34.2', null, true),
+  ('SALTO', 'MODULADOR', '192.168.34.15', null, true),
+  ('SALTO', 'MODULADOR', '192.168.34.16', null, true),
+  ('SALTO', 'IP_QAM', '192.168.34.22', null, true),
+  ('TEPEHUANES', 'IP_QAM', '192.168.34.30', null, true),
+  ('TEPEHUANES BAJOS', 'IP_QAM', '192.168.34.28', null, true),
+  ('TEPEHUANES ALTOS', 'IP_QAM', '192.168.34.29', null, true),
+  ('VICENTE', 'IP_QAM', '192.168.34.21', null, true),
+  ('VICENTE', 'SEP48', '192.168.34.7', null, true),
+  ('VICENTE', 'SEP48', '192.168.34.10', null, true),
+  ('RODEO', 'IP_QAM', '192.168.34.24', null, true),
+  ('RODEO', 'SEP48', '192.168.34.11', null, true),
+  ('RODEO', 'SEP48', '192.168.34.12', null, true),
+  ('VICTORIA', 'IP_QAM', '192.168.34.23', null, true),
+  ('VICTORIA', 'SEP48', '192.168.34.13', null, true),
+  ('VICTORIA', 'SEP48', '192.168.34.14', null, true),
+  ('CUENCAME', 'IP_QAM', '192.168.34.25', null, true),
+  ('CUENCAME', 'SEP48', '192.168.34.17', null, true),
+  ('CUENCAME', 'SEP48', '192.168.34.18', null, true),
+  ('CANATLAN', 'IP_QAM', '192.168.34.26', null, true),
+  ('CANATLAN', 'SEP48', '192.168.34.19', null, true),
+  ('CANATLAN', 'SEP48', '192.168.34.20', null, true)
+on conflict do nothing;
+-- Asigna la VPN de cada equipo desde la web (Equipos > Editar).
